@@ -1,0 +1,18 @@
+# .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.vspscc
+*.vssscc
+*.bak
+*.log
+project.lock.json
+.vs/
+# Frontend (Node.js/NPM)
+node_modules/
+build/
+dist/
+.env
+**/Properties/PublishProfiles/
+.config
